@@ -1,0 +1,24 @@
+/* :root {
+    --mainColor: #eaeaea;
+    --secondaryColor: #fff;
+    --mainTextColor: #fff;
+    --secondaryTextColor: #eeeeee;
+    --borderColor: #164D56;
+    --themeDotBorder: #fff;
+    --previewBg: rgb(25, 39, 52, 0.8);
+    --previewShadow: #111921;
+    --buttonColor: #17a2b8
+} */
+:root {
+    --mainColor: #15202B;
+    --secondaryColor: #192734;
+    --secondaryText:#eeeeee;
+    --mainText:#fff;
+    --mainTextColor: #000;
+    --secondaryTextColor: #4b5156;
+    --borderColor: #164D56;
+    --themeDotBorder: #fff;
+    --previewBg: rgb(25, 39, 52, 0.8);
+    ---previewShadow: #111921;
+    --buttonColor: #17a2b8
+}
